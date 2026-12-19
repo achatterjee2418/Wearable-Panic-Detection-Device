@@ -24,3 +24,6 @@ A smart wearable prototype designed to identify potential panic or distress situ
 - **Emergency Alerts:** Planned GSM integration for sending alerts to predefined contacts.
 - **Cloud Connectivity:** Planned cloud deployment for remote monitoring and data management.
 - **Offline Functionality:** Intended local detection and decision-making without continuous internet connectivity.
+
+The following image shows the hardware prototype developed using the ESP32-S3 and MAX30102 sensor:
+![Wearable Panic Detection Device Hardware Prototype](Screenshot%202026-12-20%20012405.png)
