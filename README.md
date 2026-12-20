@@ -27,3 +27,29 @@ A smart wearable prototype designed to identify potential panic or distress situ
 
 The following image shows the hardware prototype developed using the ESP32-S3 and MAX30102 sensor:
 ![Wearable Panic Detection Device Hardware Prototype](Screenshot%202026-12-20%20012405.png)
+
+## Model Performance
+The project incorporates two machine learning components for physiological panic detection and audio-based distress detection.
+
+### 1. HRV-Based Panic Detection: A Random Forest classifier analyses HRV features extracted from PPG signals to distinguish between Normal and Panic states.
+
+| Evaluation Metric | Result |
+|---|---:|
+| Test Accuracy | 92.33% |
+| ROC-AUC Score | 0.9375 |
+| Panic Class Recall | 80% |
+| Feature-Extracted Windows | 1,497 |
+
+### 2. Audio-Based Scream Detection: The audio detection system follows a dual-gate approach:
+
+- Gate 1: Scream Classification: Classifies audio into Child, Normal, Women, and Scream categories.
+- Gate 2: Voice Biometric Verification: Compares voice embeddings to verify whether the detected voice matches the enrolled user.
+
+| Evaluation Metric | Result |
+|---|---:|
+| Gate 1 Classification Accuracy | 98.17% |
+| Same-Person Voice Similarity | 0.9032 |
+| Automatic Verification Threshold | 0.6445 |
+
+
+
