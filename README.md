@@ -50,6 +50,24 @@ The project incorporates two machine learning components for physiological panic
 | Gate 1 Classification Accuracy | 98.17% |
 | Same-Person Voice Similarity | 0.9032 |
 | Automatic Verification Threshold | 0.6445 |
+## Model Evaluation Results
 
+### HRV-Based Panic Detection
+
+![HRV ROC Curve](Screenshot%202026-12-26%20145700.png)
+
+![HRV Confusion Matrix](Screenshot%202026-12-26%20145741.png)
+
+### Audio-Based Scream Detection
+
+![Audio Model Learning Curves](Screenshot%202026-12-26%20150415.png)
+
+![Gate 1 Scream Classifier Confusion Matrix](Screenshot%202026-12-26%20150615.png)
+
+![Gate 2 Biometric Similarity Distribution](Screenshot%202026-12-26%20150755.png)
+
+![Scream Classification and Voice Enrollment Output](Screenshot%202026-12-26%20150904.png)
+
+![Biometric Verification and Impostor Rejection Output](Screenshot%202026-12-26%20150914.png)
 
 
